@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>09: Decision Models &middot; Language Models</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg?v=winter20261011" type="image/svg+xml">
+</head>
+<body>
+  <div class="container">
+    <a href="../index.html" class="back-link">Lectures</a>
+
+    <div class="lecture-detail">
+      <h2>09: Decision Models</h2>
+      <p class="lecture-meta">Monday, 11 January 2027, 13:45&ndash;15:15, H&ouml;rsaal 9.122</p>
+
+      <section>
+        <h3>Overview</h3>
+        <p>
+          Instead of writing an answer token by token, a decision model reads a
+          probability for every allowed answer from a single forward pass. The
+          lecture builds one from a small open model and then asks whether its
+          numbers can be trusted: calibration, reliability diagrams, and
+          temperature scaling on held-out data. It closes with how to act on a
+          probability and with a critical look at a recent commercial decision
+          model and the claims made for it.
+        </p>
+      </section>
+
+      <section>
+        <h3>Topics</h3>
+        <ul>
+          <li>Generate or decide: one forward pass instead of one pass per token</li>
+          <li>Masking the vocabulary and renormalising over the allowed answers</li>
+          <li>A decision model in 17 lines of code, and a tokenisation trap</li>
+          <li>Calibration: reliability diagrams and expected calibration error</li>
+          <li>Temperature scaling, and why it is fitted on held-out data</li>
+          <li>Letter bias in multiple-choice answers</li>
+          <li>From probabilities to decisions: cost thresholds, abstention, risk and coverage</li>
+          <li>Prediction sets with conformal prediction</li>
+          <li>Case study: TypeSafe&rsquo;s Jev and an independent evaluation</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Slides</h3>
+        <p>The slides will be available here on the day of the lecture (password protected).</p>
+      </section>
+
+      <section>
+        <h3>Reading</h3>
+        <ul>
+          <li><a href="https://arxiv.org/abs/1706.04599" target="_blank" rel="noopener">Guo et al., On Calibration of Modern Neural Networks</a> (ICML 2017)</li>
+          <li><a href="https://arxiv.org/abs/2309.03882" target="_blank" rel="noopener">Zheng et al., Large Language Models Are Not Robust Multiple Choice Selectors</a> (ICLR 2024)</li>
+          <li><a href="https://arxiv.org/abs/2107.07511" target="_blank" rel="noopener">Angelopoulos &amp; Bates, A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification</a> (2021)</li>
+          <li><a href="https://nishtahir.com/build-your-own-decision-model/" target="_blank" rel="noopener">N. Tahir, Build your own decision model</a> (2026)</li>
+        </ul>
+        <p class="disclaimer">External links are optional supplementary material. The course instructor is not responsible for changes to third-party content or its availability.</p>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; 2026 Philipp Wicke. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
