@@ -52,6 +52,26 @@
         <p><a href="../slides/LEC05_Pretraining_and_Scaling.pdf">LEC05_Pretraining_and_Scaling.pdf</a> (password protected)</p>
       </section>
 
+      <section id="why-decoder-only">
+        <h3>Note: Why decoder-only won the frontier</h3>
+        <p>
+          A decoder such as GPT predicts the next word at every position, so one
+          sentence gives a training example for nearly every word. BERT learns
+          only from the roughly 15% of words that are masked, so it gets far
+          fewer examples from the same text and similar compute. A decoder is
+          also simpler to scale: it is one block repeated many times, while an
+          encoder-decoder such as T5 has two connected stacks. Finally,
+          predicting the next word is already generating text. Translation,
+          summaries, answers and code can all be written as text to be
+          continued, so one model can handle many tasks from a prompt.
+        </p>
+        <p>
+          This does not make decoders better at everything. Encoders see both
+          sides of a word and are still widely used for search and
+          classification.
+        </p>
+      </section>
+
       <section>
         <h3>Reading</h3>
         <ul>
